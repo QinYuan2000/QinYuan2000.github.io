@@ -1,0 +1,58 @@
+熊熊咖啡馆  /  靠窗的位子  ·  借把伞  ·  三点十七分
+试玩版 0.5     美术、音乐与音效来源
+
+场景
+
+馒头猪、大头熊、胖胖鸟和碎花猪的外形取自毛绒玩偶照片。咖啡馆的日景、雨景和傍晚，长凳、门廊、江岸、码头与桌面特写，以及角色、伞具和杯具，均按这些角色的设定使用图像生成工具制作。窗边的巨型馒头猪照片使用了玩偶原图。故事、对白、印花图案与互动程序为本作设计。本作为非官方、非商业的个人创作。大头熊的外形参考了 LINE FRIENDS 的 BROWN（布朗熊），相关角色权利归原权利人所有。本作与 LINE FRIENDS / IPX 无隶属或合作关系。
+
+窗外建筑的参考照片为 Quintin Soloviev 拍摄的 Shanghai, China skyline。参考原照片中的楼群位置生成窗外景色，视角、天空与光线已改变。
+https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+
+吧台使用 Poly Haven 的 Wood Table 001，Dimitrios Savva 摄影，Rico Cilliers 处理。使用 2K 漫反射贴图，在游戏中叠加光影。
+https://polyhaven.com/a/wood_table_001
+CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+
+音乐
+
+下午   Jazz Brunch
+Kevin MacLeod (incompetech.com)   ISRC USUAN1700074
+https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700074
+CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+使用原版 MP3，播放时调节音量并循环。
+
+片尾   Robert Schumann, Kinderszenen, Op. 15, No. 1
+Von fremden Ländern und Menschen
+演奏及录音   Leonard Vertighel，2007 年
+https://commons.wikimedia.org/wiki/File:Schumann_-_Kinderszenen_1.ogg
+CC BY-SA 3.0   https://creativecommons.org/licenses/by-sa/3.0/
+从原始 Ogg Vorbis 转码为 MP3，保留完整演奏。随附的转码录音沿用 CC BY-SA 3.0。
+
+音效
+
+Coffee Pour and Stir   RealSquink，2025 年
+https://freesound.org/people/RealSquink/sounds/788304/
+从录音中截取倒咖啡、搅拌与杯勺碰撞声，调整淡入、淡出、均衡及音量。
+
+service bell ring   AlaskaRobotics，2014 年
+https://freesound.org/people/AlaskaRobotics/sounds/221515/
+截取铃声，调整均衡和衰减。
+两项录音均为 CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+
+Rain against the window   cori（Cori Samuel）  公有领域
+https://commons.wikimedia.org/wiki/File:Rain_against_the_window.ogg
+截取雨声、调节音量与频段、添加淡入淡出，转为 MP3。
+
+Blümlisalp Horn   Nachtbold
+https://commons.wikimedia.org/wiki/File:Bl%C3%BCmlisalp_Horn.ogg
+CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+汽笛取自蒸汽船实录，截取、变速、滤波和淡入淡出后用于游戏。不是上海现场录音。
+
+第三话另有为本作合成的木桌与布垫两种落杯声，以及布垫摩擦木头的声音。贴近桌面时，对同一组采样调节频率和音量。
+
+字体
+
+霞鹜文楷 LXGW WenKai Regular，使用网页所需字符子集，转为 WOFF。
+https://github.com/lxgw/LxgwWenKai
+SIL Open Font License 1.1。完整许可与版权信息见 assets/OFL.txt。
+

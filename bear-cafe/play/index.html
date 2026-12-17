@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#21150f">
+<title>熊熊咖啡馆 · 江畔小店</title>
+<link rel="icon" href="../art/cup.svg">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/room.css">
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="bell" viewBox="0 0 32 32"><path d="M4 22a12 12 0 0 1 24 0H4zm-2 4h28M16 10V6m-3 0h6M9 18q1-3 4-4"/></symbol>
+<symbol id="book" viewBox="0 0 32 32"><path d="M16 9Q11 5 3 7v19q7-2 13 2 6-4 13-2V7q-7-2-13 2v19M8 12h3m-3 5h4m9-5h4m-4 5h4"/></symbol>
+<symbol id="note" viewBox="0 0 32 32"><path d="M12 23V8l15-3v16M12 13l15-3"/><ellipse cx="8" cy="24" rx="4" ry="3"/><ellipse cx="23" cy="22" rx="4" ry="3"/></symbol>
+<symbol id="mute" viewBox="0 0 32 32"><path d="M15 5 7 12H3v8h4l8 7V5M21 12l8 8m0-8-8 8"/></symbol>
+<symbol id="big" viewBox="0 0 32 32"><path d="M5 13V6h7m8 0h7v7m0 6v7h-7m-8 0H5v-7"/></symbol>
+<symbol id="arrow" viewBox="0 0 32 32"><path d="M5 16h21m-8-8 8 8-8 8"/></symbol>
+<symbol id="back" viewBox="0 0 32 32"><path d="M27 16H6m8-8-8 8 8 8"/></symbol>
+<symbol id="cup" viewBox="0 0 32 32"><path d="M4 13h19v4q0 9-9 9H13q-9 0-9-9zm19 0h3a4 4 0 0 1 0 8h-4M4 28h21M10 9c3-2-3-4 0-6m6 6c3-2-3-4 0-6"/></symbol>
+<symbol id="undo" viewBox="0 0 32 32"><path d="M5 12h14a7 7 0 1 1 0 14h-8M12 5l-7 7 7 7"/></symbol>
+<symbol id="pen" viewBox="0 0 32 32"><path d="M4 28l2-7L23 4q2-2 5 2 2 1-1 4L11 26l-7 2zm4-8 5 5M20 7l5 5"/></symbol>
+<symbol id="x" viewBox="0 0 32 32"><path d="m8 8 16 16M8 24 24 8"/></symbol>
+<symbol id="save" viewBox="0 0 32 32"><path d="M16 3v17m-7-7 7 7 7-7M5 21v6h22v-6"/></symbol>
+<symbol id="play" viewBox="0 0 32 32"><path d="M9 5l18 11-18 11z"/></symbol>
+<symbol id="camera" viewBox="0 0 32 32"><path d="M5 10h4l3-5h8l3 5h4q3 0 3 3v12q0 3-3 3H5q-3 0-3-3V13q0-3 3-3z"/><circle cx="16" cy="18" r="6"/><path d="M25 14h1"/></symbol>
+<symbol id="ship" viewBox="0 0 32 32"><path d="M3 17h26l-5 8H8zM8 17V9h16v8M13 9V4h5v5M2 29q3-3 7 0 3 3 7 0 3-3 7 0 3 3 7 0M12 13h1m5 0h1"/></symbol>
+<symbol id="spoon" viewBox="0 0 32 32"><path d="M15 15C9 5 27 0 29 6C31 12 21 21 17 17L6 29Q2 32 2 27z"/></symbol>
+<symbol id="drop" viewBox="0 0 32 32"><path d="M16 3 C14 9 6 15 6 21a10 9 0 0 0 20 0c0-6-9-15-10-18zM10 21q0 3 3 4"/></symbol>
+</defs></svg>
+<main id="game" aria-label="熊熊咖啡馆">
+ <div id="view">
+  <img id="day" alt="江边的咖啡馆。胖胖鸟坐在馒头猪背上，大头熊戴着礼帽。" src="assets/cafe.png">
+  <img id="night" fetchpriority="low" alt="打烊时的咖啡馆" src="assets/evening.png">
+  <img id="rain" alt="雨天的靠窗座位">
+  <canvas id="air" width="1344" height="756"></canvas>
+ </div>
+ <div id="shop"><div class="loading" role="status">正在开店，请稍候…</div></div>
+ <section id="desk" hidden aria-label="做饮料"></section>
+ <div id="tools"></div>
+ <div id="toast" role="status" aria-live="polite"></div>
+ <section id="modal" hidden aria-label="手记" role="dialog" aria-modal="true"></section>
+ <div id="fade"></div>
+</main>
+<div id="rotate">横过来，能看清整张吧台。</div>
+<noscript>请在浏览器中启用 JavaScript 后打开。</noscript>
+<script defer src="assets/atlas.js"></script>
+<script defer src="assets/cups.js"></script>
+<script defer src="assets/main.js"></script>
+<script defer src="assets/prints.js"></script><script defer src="assets/story.js"></script><script defer src="assets/second.js"></script>
+<script defer src="assets/sounds.js"></script><script defer src="assets/third.js"></script>
+</body>
+</html>
